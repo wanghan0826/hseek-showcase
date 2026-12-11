@@ -1,0 +1,15 @@
+import { defineConfig } from "drizzle-kit";
+import "dotenv/config";
+
+const connectionString = process.env.DATABASE_URL;
+
+if (!connectionString) {
+  throw new Error("DATABASE_URL is required for database migration commands");
+}
+
+export default defineConfig({
+  schema: "./drizzle/schema.ts",
+  out: "./drizzle",
+  dialect: "mysql",
+  dbCredentials: { url: connectionString },
+});

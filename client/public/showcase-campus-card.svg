@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">演示校园卡占位图</title>
+  <desc id="desc">仅用于本地后台展示的虚构校园卡</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d5dfc"/>
+      <stop offset="1" stop-color="#e85d9e"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" rx="40" fill="url(#bg)"/>
+  <rect x="48" y="48" width="864" height="504" rx="28" fill="#fff" fill-opacity=".94"/>
+  <circle cx="190" cy="280" r="88" fill="#ebe8ff"/>
+  <circle cx="190" cy="252" r="34" fill="#7c6df2"/>
+  <path d="M124 372c8-55 36-82 66-82s58 27 66 82" fill="#7c6df2"/>
+  <text x="330" y="190" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#2b2b38">Hseek Demo University</text>
+  <text x="330" y="260" font-family="Arial, sans-serif" font-size="30" fill="#5d5d70">TEST STUDENT CARD</text>
+  <text x="330" y="330" font-family="Arial, sans-serif" font-size="25" fill="#77778a">ID: DEMO-2026-001</text>
+  <text x="330" y="380" font-family="Arial, sans-serif" font-size="25" fill="#77778a">Name: Fictional Student</text>
+  <rect x="330" y="430" width="390" height="56" rx="28" fill="#6d5dfc" fill-opacity=".12"/>
+  <text x="365" y="467" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#6d5dfc">SHOWCASE DATA ONLY</text>
+</svg>
